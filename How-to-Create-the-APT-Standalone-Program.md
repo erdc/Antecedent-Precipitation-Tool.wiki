@@ -10,3 +10,5 @@ The following steps outline the creation process.
 
 4. Once the `main_ex.spec` file is set up for your local Windows machine, running the command `pyinstaller main_ex.spec` within your conda environment will create the APT program for you.  
 
+5. There will be two new directories present in your APT repository: build and dist. The dist directory will contain a sub-directory which contains the entirety of the APT standalone program. If you need to recreate the APT program both the build and dist directories must be deleted in order to re-create the program. 
+
