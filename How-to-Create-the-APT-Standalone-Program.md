@@ -6,3 +6,7 @@ The following steps outline the creation process.
 
 2. At this point, if you have your conda environment running and you have cloned the APT onto your local Windows machine, you can execute the APT within your conda environment. For instance, if you navigate to the arc/ directory in the Antecedent-Precipitation-Tool repository and issue the command `python ant_GUI.py` in your conda prompt with your APT environment activated, you can use the APT graphical user interface. 
 
+3. To create the APT program, you'll need to make sure of the [`main_ex.spec`](https://github.com/erdc/Antecedent-Precipitation-Tool/blob/apt_v200/main_ex.spec) file within the main repository. You will need to adjust the paths specified in this spec file to your local paths. 
+
+4. Running the command `pyinstaller main_ex.spec`
+
