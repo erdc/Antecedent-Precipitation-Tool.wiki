@@ -8,5 +8,5 @@ The following steps outline the creation process.
 
 3. To create the APT program, you'll need to make sure of the [`main_ex.spec`](https://github.com/erdc/Antecedent-Precipitation-Tool/blob/apt_v200/main_ex.spec) file within the main repository. You will need to adjust the paths specified in this spec file to your local paths. 
 
-4. Running the command `pyinstaller main_ex.spec`
+4. Once the `main_ex.spec` file is set up for your local Windows machine, running the command `pyinstaller main_ex.spec` within your conda environment will create the APT program for you.  
 
