@@ -1,3 +1,7 @@
+* Issue: The APT continuously scrolls through “Searching for primary station… No suitable primary station locations were found by the APT.” 
+
+There are no nearby stations for the APT to complete the analysis.  Use the gridded precipitation dataset.  
+
 * Error: Null values remain after interpolation…the APT cannot complete this analysis.  
 
 There was not enough precipitation data to build the 30-year record because there were either 1) not enough stations or 2) all stations are missing the same days of data. Close the APT, reboot, and try again. If that doesn’t resolve the error, use the gridded precipitation dataset.  
