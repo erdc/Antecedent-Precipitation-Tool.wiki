@@ -248,7 +248,9 @@ Microsoft Outlook not found on this machine. Cannot create message automatically
 
  •• Answer 6: 
  
-This needs further investigation as a cause for this error is currently unknown. Best course of action is to restart the apt and retry analysis. Should the tool continue to fail reinstall and try again. Should it continue to fail please contact apt-report-issue@usace.army.mil
+Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
+
+Should the APT continue to fail please contact apt-report-issue@usace.army.mil  
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
  
@@ -306,7 +308,9 @@ Testing if NOAA's Server is currently accessible...
 
  •• Answer 8:
  
-Best course of action is to restart the apt and retry analysis. Should the tool continue to fail reinstall and try again. Should it continue to fail please contact apt-report-issue@usace.army.mil   
+Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
+
+Should the APT continue to fail please contact apt-report-issue@usace.army.mil  
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
@@ -363,7 +367,9 @@ Downloading list of NCDC GHCN daily weather stations...
 
  •• Answer 10:
  
- This needs further investigation as a cause for this error is currently unknown. Best course of action is to restart the apt and retry analysis. Should the tool contine to fail reinstall and try again. Should it continue to fail please contact apt-report-issue@usace.army.mil
+Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
+
+Should the APT continue to fail please contact apt-report-issue@usace.army.mil  
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
@@ -391,6 +397,8 @@ Downloading list of NCDC GHCN daily weather stations...
 
  •• Answer 11:
  
- This needs further investigation as a cause for this error is currently unknown. Best course of action is to restart the apt and retry analysis. Should the tool contine to fail reinstall and try again. Should it continue to fail please contact apt-report-issue@usace.army.mil
+Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
+
+Should the APT continue to fail please contact apt-report-issue@usace.army.mil  
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
