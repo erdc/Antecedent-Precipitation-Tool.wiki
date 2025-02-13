@@ -171,7 +171,7 @@ Waiting for sub-processes to download stations:
 All jobs complete.  Killing sub-processes...
 Waiting for sub-processes to close...
 All sub-processes dead and accounted for.
------------------------------------------------------------------------------------------------------------------------
+#-----------------------------------------------------------------------------------------------------------------------
 
 Attempting to pickle Station Records for future use within 12 hours...
 Searching for primary station...
@@ -274,7 +274,7 @@ No suitable station available to replace null values.
 Attempting linear interpolation to fill null values...
 82 null values remaining.
 Unfortunately, data gaps still persist after interpolating. Therefore, the APT was unable to complete your analysis.
------------------------------------------------------------------------------------------------------------------------
+#-----------------------------------------------------------------------------------------------------------------------
 
 Null values remain after interpolation... the APT cannot complete this analysis
 
@@ -338,7 +338,7 @@ No suitable station available to replace null values.
 Attempting linear interpolation to fill null values...
 88 null values remaining.
 Unfortunately, data gaps still persist after interpolating. Therefore, the APT was unable to complete your analysis.
------------------------------------------------------------------------------------------------------------------------
+#-----------------------------------------------------------------------------------------------------------------------
 
 Null values remain after interpolation... the APT cannot complete this analysis
 
