@@ -1,13 +1,13 @@
 Errors reported to the APT Help Desk and potential solutions...
 
- • Error 1:   
+• Error 1
 ----
  ############################################      ###################################     
  # --- National Map EPQS Server Offline --- #  OR  # --- NED EPQS Server Offline --- #
  ############################################      ###################################
 ----
 
- • Answer 1: 
+• Answer 1
 
 The APT needs the elevation data from that service to ensure that it is selecting the most appropriate primary and secondary weather stations for the analysis. This service is operated and maintained by USGS. Generally, services are back online within 24 hours. Users can check the status of the service here: https://stats.uptimerobot.com/gxzRZFARLZ/793824472. 
 
@@ -16,7 +16,7 @@ Close the APT and retry after the USGS services are back online.
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
- • Error 2:   
+• Error 2 
 ----
 #######################################################################################################################
 #### ------------------------------------------- SINGLE POINT ANALYSIS ------------------------------------------- ####
@@ -66,7 +66,8 @@ Evaluating sample points...
 	KeyError: '2025-01-13'
 	Determining relationship between sample points and the normal range...
 ----
- •• Answer 2: 
+
+• Answer 2 
  
 Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
 
@@ -75,8 +76,9 @@ Should the APT continue to fail please contact apt-report-issue@usace.army.mil
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
- • Error 3: 
 
+• Error 3
+----
 #######################################################################################################################
 #### ----------------------------------------- NOAA Server Status Check ------------------------------------------ ####
 #######################################################################################################################
@@ -99,15 +101,17 @@ Testing if NOAA's Server is currently accessible...
   NOAA's Server is ###---OFFLINE---###
                    ###################
   Request terminated, as weather data is currently inaccessbile.
+----
 
- •• Answer 3: 
+• Answer 3 
  
 This error is most likely caused by one of two problems. Either there is a network error or configuration that is preventing the APT from reaching ftp://ftp.ncdc.noaa.gov in which case the problem will need to be solved by the system administrator on the network in question, as the APT has no ability to override the network settings of its host environment. The second potential cause of this issue could be that NOAA's server is legitimately down. The best way to differentiate between the two problems would be to attempt to run the APT on other machines and with other networks.
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
- • Error 4:
+• Error 4
 
+----
 #--------------------------------------- PDSI - Palmer Drought Severity Index ---------------------------------------#
 Querying the Palmer Drought Severity Index...
   Checking for this month's PDSI file on local drive...
@@ -151,15 +155,17 @@ requests.exceptions.SSLError: HTTPSConnectionPool(host='www1.ncdc.noaa.gov', por
   'www.ncei.noaa.gov'")))
       #---PDSI Not Available---#
 -----------------------------------------------------------------------------------------------------------------------
+----
 
- •• Answer 4: 
+• Answer 4 
  
 This is most likely caused by an issue with the configuration of the host computer's network. The best thing to do here would be make sure everything is up to date and reinstall the APT. Should that fail contact local system administrators to look into why the APT is failing to connect to the public internet.
  
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
- • Error 5:
+• Error 5
 
+----
 #---------------------------------------------- MULTIPROCESSING FINISH ----------------------------------------------#
 Waiting for sub-processes to download stations:
 All jobs complete.  Killing sub-processes...
@@ -180,14 +186,17 @@ No suitable primary station locations were found by the APT...
 Searching for primary station...
 No suitable primary station locations were found by the APT...
 
- •• Answer 5: 
+----
+
+• Answer 5
  
  The APT could not find enough data to run. Run the APT in gridded mode in regions with sparse data.
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
- • Error 6:
+• Error 6
 
+----
 #######################################################################################################################
 #### --------------------------------- Single Point Batch Analysis - Date 1 of 3 --------------------------------- ####
 #######################################################################################################################
@@ -246,8 +255,9 @@ Traceback (most recent call last):
 RuntimeError: NetCDF: I/O failure
 Microsoft Outlook not found on this machine. Cannot create message automatically.
  -Opening error log for user to transmit manually...
+----
 
- •• Answer 6: 
+• Answer 6
  
 Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
 
@@ -256,8 +266,9 @@ Should the APT continue to fail please contact apt-report-issue@usace.army.mil
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
  
  
-  • Error 7:
-  
+• Error 7
+
+----  
 No suitable station available to replace null values.
 
 Attempting linear interpolation to fill null values...
@@ -267,16 +278,18 @@ Unfortunately, data gaps still persist after interpolating. Therefore, the APT w
 
 Null values remain after interpolation... the APT cannot complete this analysis
 
+----
 
- •• Answer 7: 
+• Answer 7
  
  The APT could not find enough data to run. Run the APT in gridded mode in regions with sparse data.
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
 
-  • Error 8:
-  
+• Error 8
+ 
+---- 
 #######################################################################################################################
 #### ----------------------------------------- NOAA Server Status Check ------------------------------------------ ####
 #######################################################################################################################
@@ -307,7 +320,9 @@ Testing if NOAA's Server is currently accessible...
 #### -------------------------------------- Analyzing NOAA Gridded Dataset --------------------------------------- ####
 #######################################################################################################################
 
- •• Answer 8:
+----
+
+• Answer 8
  
 Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
 
@@ -315,8 +330,9 @@ Should the APT continue to fail please contact apt-report-issue@usace.army.mil
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
-  • Error 9:
+• Error 9
   
+----
 No suitable station available to replace null values.
 
 Attempting linear interpolation to fill null values...
@@ -340,15 +356,17 @@ Traceback (most recent call last):
   File "arc\anteProcess.py", line 1184, in createFinalDF
 RuntimeError: No active exception to reraise
 
+----
 
- •• Answer 9: 
+• Answer 9
  
  The APT could not find enough data to run. Run the APT in gridded mode in regions with sparse data.
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
-  • Error 10:
-  
+• Error 10
+ 
+---- 
 #######################################################################################################################
 #### ------------------------------------------- SINGLE POINT ANALYSIS ------------------------------------------- ####
 #######################################################################################################################
@@ -364,9 +382,9 @@ Creating output directory (C:\Users\<user>\Documents\Antecedent Precipitation To
 Creating stationData output directory (C:\Users\<user>\Documents\Antecedent Precipitation
   Tool\Outputs\v2_0_0\39.550723, -90.385151\Station Data)...
 Downloading list of NCDC GHCN daily weather stations...
+----
 
-
- •• Answer 10:
+• Answer 10
  
 Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
 
@@ -375,8 +393,9 @@ Should the APT continue to fail please contact apt-report-issue@usace.army.mil
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
 
-  • Error 11:
-  
+• Error 11
+ 
+----
 #######################################################################################################################
 #### ----------------------------- HUC12 WATERSHED ANALYSIS - SAMPLING POINT 1 of 3 ------------------------------ ####
 #######################################################################################################################
@@ -394,9 +413,9 @@ Creating output directory (C:\Users\<user>\Desktop\Antecedent.Precipitation.Tool
 Creating stationData output directory (C:\Users\<user>\Desktop\Antecedent.Precipitation.Tool\Antecedent Precipitation
   Tool\Outputs\v2_0_0\35.885555, -88.747452\Station Data)...
 Downloading list of NCDC GHCN daily weather stations...
+----
 
-
- •• Answer 11:
+• Answer 11
  
 Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
 
