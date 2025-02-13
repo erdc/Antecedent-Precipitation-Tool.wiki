@@ -1,11 +1,11 @@
 Errors reported to the APT Help Desk and potential solutions...
 
  • Error 1:   
-
+----
  ############################################      ###################################     
  # --- National Map EPQS Server Offline --- #  OR  # --- NED EPQS Server Offline --- #
  ############################################      ###################################
-
+----
  •• Answer 1: 
 
 The APT needs the elevation data from that service to ensure that it is selecting the most appropriate primary and secondary weather stations for the analysis. This service is operated and maintained by USGS. Generally, services are back online within 24 hours. Users can check the status of the service here: https://stats.uptimerobot.com/gxzRZFARLZ/793824472. 
@@ -16,7 +16,7 @@ Close the APT and retry after the USGS services are back online.
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
  • Error 2:   
-
+----
 #######################################################################################################################
 #### ------------------------------------------- SINGLE POINT ANALYSIS ------------------------------------------- ####
 #######################################################################################################################
@@ -64,7 +64,7 @@ Evaluating sample points...
 	  File "pandas\core\indexes\datetimes.py", line 738, in get_loc
 	KeyError: '2025-01-13'
 	Determining relationship between sample points and the normal range...
-
+----
  •• Answer 2: 
  
 Best course of action is to restart the apt and retry analysis. If the error continues, download a fresh copy of the APT, reinstall, and try the analysis again.  Download: https://github.com/erdc/Antecedent-Precipitation-Tool/releases/
