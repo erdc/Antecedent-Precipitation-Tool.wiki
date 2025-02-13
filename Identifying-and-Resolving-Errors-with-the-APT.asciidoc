@@ -358,7 +358,7 @@ RuntimeError: No active exception to reraise
 
 • Answer 9
  
- The APT could not find enough data to run. Run the APT in gridded mode in regions with sparse data.
+The APT could not find enough data to run. Run the APT in gridded mode in regions with sparse data.
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
 
