@@ -1,3 +1,5 @@
+_NOTE: The text below is the help file included when downloading APT v3.0._
+
 Antecedent Precipitation Tool (APT) User Support
 
 The most recent APT documentation is available on our Github wiki page:
