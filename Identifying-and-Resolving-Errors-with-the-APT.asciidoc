@@ -419,3 +419,41 @@ Best course of action is to restart the apt and retry analysis. If the error con
 Should the APT continue to fail please contact apt-report-issue@usace.army.mil  
 
 ‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
+
+
+• Error 12
+
+#--------------------------------------------- GRAPH & TABLE GENERATION ---------------------------------------------#
+Constructing graph, plotting data, and configuring tables...
+(365,)
+Generating figure with graph and tables...
+
+Saving D:\APT\antecedent.precipitation.tool-v3.0.8\_internal\..\Outputs\v3\32.5, -90.5\2024-10-01.pdf
+The APT cannot complete this analysis.
+
+The following error occurred. Please close the APT and reboot.
+
+Exception in Tkinter callback
+Traceback (most recent call last):
+  File "tkinter\__init__.py", line 1921, in __call__
+  File "arc\ant_GUI.py", line 853, in calculate_and_graph
+  File "arc\ant_GUI.py", line 932, in get_inputs_unique
+  File "arc\ant_GUI.py", line 1503, in calculate_or_add_batch
+  File "arc\anteProcess.py", line 556, in setInputs
+  File "arc\anteProcess.py", line 2221, in createFinalDF
+  File "matplotlib\figure.py", line 3490, in savefig
+  File "matplotlib\backend_bases.py", line 2184, in print_figure
+  File "matplotlib\backend_bases.py", line 2040, in <lambda>
+  File "matplotlib\backends\backend_pdf.py", line 2779, in print_pdf
+  File "matplotlib\backends\backend_pdf.py", line 687, in __init__
+  File "matplotlib\cbook.py", line 546, in to_filehandle
+PermissionError: [Errno 13] Permission denied: 'D:\\APT\\antecedent.precipitation.tool-v3.0.8\\_internal\\..\\Outputs\\v3\\32.5, -90.5\\2024-10-01.pdf'
+
+
+• Answer 12
+
+This error occurs when running the APT back to back on the same date with the PDF from the previous run open on your computer.  The APT uses the date of the run as the file name for the PDF for each distinct location.  This error may occur when other CSV and KML results files are open as well.  
+
+To resolve the error, close any APT results from the same day and location and rerun the tool.  
+
+‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵‿︵
